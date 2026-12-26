@@ -1,4 +1,4 @@
-# TermuxUbuntuPRoot
+## TermuxUbuntuPRoot
 
 > 🌐 [لغات أخرى / Other languages](README.md)
 
