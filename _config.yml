@@ -3,3 +3,89 @@
 # even though the site is served from the custom domain.
 url: https://pato.is-a.dev
 baseurl: /TermuxUbuntuPRoot
+title: TermuxUbuntuPRoot
+description: Guide on how to install Ubuntu inside Termux using PRoot
+lang: en
+
+# Per-translation SEO metadata. The README files carry no front matter
+# (so they render cleanly on GitHub), so title/description/lang for each
+# rendered page are set here via front matter defaults scoped by path.
+defaults:
+  - scope:
+      path: "README.md"
+    values:
+      title: "Install Ubuntu in Termux with PRoot"
+      description: "Practical guide to install Ubuntu in Termux on Android using PRoot, without root access. Available in 12 languages."
+      lang: "en"
+  - scope:
+      path: "README.en.MD"
+    values:
+      title: "Ubuntu in Termux with PRoot (English)"
+      description: "Practical guide to install Ubuntu in Termux on Android using PRoot, without root access, including optional GUI setup."
+      lang: "en"
+  - scope:
+      path: "README.pt-br.MD"
+    values:
+      title: "Instalar Ubuntu no Termux com PRoot"
+      description: "Guia prático para instalar o Ubuntu no Termux, no Android, usando PRoot e sem acesso root, com interface gráfica opcional."
+      lang: "pt-BR"
+  - scope:
+      path: "README.es.MD"
+    values:
+      title: "Instalar Ubuntu en Termux con PRoot"
+      description: "Guía práctica para instalar Ubuntu dentro de Termux en Android usando PRoot, sin acceso root, con interfaz gráfica opcional."
+      lang: "es"
+  - scope:
+      path: "README.ar.MD"
+    values:
+      title: "تثبيت أوبونتو في Termux مع PRoot"
+      description: "دليل عملي لتثبيت أوبونتو داخل Termux على أندرويد باستخدام PRoot، دون الحاجة إلى صلاحيات روت."
+      lang: "ar"
+  - scope:
+      path: "README.bn.MD"
+    values:
+      title: "Termux-এ PRoot দিয়ে Ubuntu ইনস্টল"
+      description: "Root ছাড়াই Android-এ Termux-এর ভিতরে PRoot ব্যবহার করে Ubuntu ইনস্টল করার ব্যবহারিক গাইড।"
+      lang: "bn"
+  - scope:
+      path: "README.fa.MD"
+    values:
+      title: "نصب اوبونتو در Termux با PRoot"
+      description: "راهنمای عملی نصب اوبونتو داخل Termux در اندروید با استفاده از PRoot، بدون نیاز به دسترسی روت."
+      lang: "fa"
+  - scope:
+      path: "README.fr.MD"
+    values:
+      title: "Installer Ubuntu dans Termux (PRoot)"
+      description: "Guide pratique pour installer Ubuntu dans Termux sur Android avec PRoot, sans accès root, avec interface graphique optionnelle."
+      lang: "fr"
+  - scope:
+      path: "README.hi.MD"
+    values:
+      title: "Termux में PRoot से Ubuntu इंस्टॉल करें"
+      description: "बिना root एक्सेस के Android पर Termux के अंदर PRoot का उपयोग करके Ubuntu इंस्टॉल करने की व्यावहारिक गाइड।"
+      lang: "hi"
+  - scope:
+      path: "README.id.MD"
+    values:
+      title: "Instal Ubuntu di Termux dengan PRoot"
+      description: "Panduan praktis menginstal Ubuntu di dalam Termux pada Android menggunakan PRoot, tanpa akses root."
+      lang: "id"
+  - scope:
+      path: "README.ru.MD"
+    values:
+      title: "Ubuntu в Termux через PRoot"
+      description: "Практическое руководство по установке Ubuntu внутри Termux на Android с помощью PRoot, без root-доступа."
+      lang: "ru"
+  - scope:
+      path: "README.tr.MD"
+    values:
+      title: "Termux'a PRoot ile Ubuntu kurma"
+      description: "Android'de Termux içine PRoot kullanarak, root erişimi olmadan Ubuntu kurmak için pratik rehber."
+      lang: "tr"
+  - scope:
+      path: "README.zh.MD"
+    values:
+      title: "在 Termux 中用 PRoot 安装 Ubuntu"
+      description: "实用指南：在 Android 的 Termux 中使用 PRoot 安装 Ubuntu，无需 root 权限，可选图形界面。"
+      lang: "zh"
